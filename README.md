@@ -17,27 +17,32 @@
 ## 📦 التثبيت والتشغيل
 
 ### المتطلبات المسبقة
+
 - Node.js (الإصدار 14 أو أحدث)
 - MongoDB (محلي أو MongoDB Atlas)
 
 ### خطوات التثبيت
 
 1. **استنساخ المشروع**
+
    ```bash
-   git clone https://github.com/your-username/mongoose-learning-project.git
+   git clone https://github.com/SalahElgarhy/mongoose-learning-project.git
    cd mongoose-learning-project
    ```
 
 2. **تثبيت التبعيات**
+
    ```bash
    npm install
    ```
 
 3. **إعداد قاعدة البيانات**
+
    - تأكد من تشغيل MongoDB محلياً أو قم بإنشاء cluster على MongoDB Atlas
    - قم بتحديث connection string في `src/DB/connection.js`
 
 4. **تشغيل المشروع**
+
    ```bash
    npm start
    # أو للتطوير
@@ -70,17 +75,18 @@
 
 ### User Management
 
-| Method | Endpoint | Description |
-|--------|----------|-------------|
-| POST | `/users/create` | إنشاء مستخدم جديد |
-| GET | `/users/find` | عرض جميع المستخدمين |
-| GET | `/users/find/:id` | البحث عن مستخدم محدد |
-| PATCH | `/users/update/:id` | تحديث بيانات مستخدم |
-| DELETE | `/users/delete/:id` | حذف مستخدم |
+| Method | Endpoint            | Description          |
+| ------ | ------------------- | -------------------- |
+| POST   | `/users/create`     | إنشاء مستخدم جديد    |
+| GET    | `/users/find`       | عرض جميع المستخدمين  |
+| GET    | `/users/find/:id`   | البحث عن مستخدم محدد |
+| PATCH  | `/users/update/:id` | تحديث بيانات مستخدم  |
+| DELETE | `/users/delete/:id` | حذف مستخدم           |
 
 ### مثال على استخدام API:
 
 #### إنشاء مستخدم جديد
+
 ```http
 POST /users/create
 Content-Type: application/json
@@ -94,6 +100,7 @@ Content-Type: application/json
 ```
 
 #### تحديث بيانات مستخدم
+
 ```http
 PATCH /users/update/USER_ID
 Content-Type: application/json
@@ -107,6 +114,7 @@ Content-Type: application/json
 ## 🗄️ هيكل قاعدة البيانات
 
 ### User Schema
+
 ```javascript
 {
   name: String (required),
