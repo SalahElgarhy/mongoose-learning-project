@@ -1,0 +1,30 @@
+{
+  "name": "mongoose-learning-project",
+  "version": "1.0.0",
+  "description": "مشروع تعليمي لتعلم Mongoose وإدارة قاعدة البيانات مع MongoDB",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "nodemon index.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "mongoose",
+    "mongodb",
+    "express",
+    "nodejs",
+    "api",
+    "crud",
+    "learning"
+  ],
+  "author": "Your Name",
+  "license": "MIT",
+  "type": "module",
+  "dependencies": {
+    "express": "^5.1.0",
+    "mongoose": "^8.17.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.0"
+  }
+}
